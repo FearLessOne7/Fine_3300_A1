@@ -1,7 +1,5 @@
 # Fine_3300_A1
-FINE3300
-Assignment 1
-Kael Dimitrov
+FINE3300 / Assignment 1 / Kael Dimitrov
 
 For this assignment, I made two Python programs. The first calculates Canadian mortgage payments under different schedules, and the second converts between CAD and USD using the latest Bank of Canada exchange rate data. We will assume all data is correctly inputed by the user, as stated in the assignment instructions.
 Both programs use class design, financial formulas, user input, and file reading. We're also using private attributes where necessary. The `__main__` block was also used in both of the programs, so each program can run directly or be imported into another file later without executing automatically. In this case, there was no import file since it was not required.
